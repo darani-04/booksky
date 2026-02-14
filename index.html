@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en"> 
+    <head> 
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device.width,initial.scale=10">
+        <title>booksky</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <script src="script.js"></script>
+        <div class="navbar">
+            <h1>booksky</h1>
+        </div>
+
+        <div class="container">
+            <div class="book-con">
+                <h1>Rich dad poor dad</h1>
+                <h2>robert</h2>
+                <p>loren  is the best dad of the world.he is a business man off america iam learning
+                    new skill thiat is called javasccript it is a scripTind language ,iam so happ to lean this.
+                </p>
+                <button onclick="deletebook(event)">Delete</button>
+            </div>
+        </div>
+            <div class="popoverlay"> </div>
+            <div class="popbox">
+                <h2>Add book</h2>
+                <form>
+                    <input type="text" placeholder="book title" id="booktit">
+                    <input type="text" placeholder="book author" id="bookaut">
+                    <textarea placeholder="short Description" id="bookdes"></textarea>
+                    <button id="addbook ">add</button>
+                    <button id="canbook">cancel</button>
+                    
+                </form>
+            </div>
+
+            <button class="addbut" id="addpop">+</button>
+            <script src="script.js"></script>
+
+        </div>
+    </body>
+</html>
